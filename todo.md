@@ -16,6 +16,8 @@
   * doctest
   * ...
   * Setup Code Coverage Badge
+  * coherent Codestyle, e.g. using pycodestyle / PEP8 -> include into continuous integration
+  * Forbid merging when pipeline fails
 * GitLab Flow Branching
   * master
   * feature branches (short-living; 1:1 correspondence to issues)
