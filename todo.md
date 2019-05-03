@@ -1,5 +1,8 @@
 # General
 * 90min meeting every 2 weeks
+  * sprint planning
+  * sprint review
+  * (sprint retrospective)
 * SCRUM
   * Determine SCRUM master
   * Do sprint planning (in GitLab)
