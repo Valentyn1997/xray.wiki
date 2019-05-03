@@ -17,6 +17,7 @@
   * ...
   * Setup Code Coverage Badge
   * coherent Codestyle, e.g. using pycodestyle / PEP8 -> include into continuous integration
+  * consider static code analysis as part of pipeline, e.g. using https://www.pylint.org/
   * Forbid merging when pipeline fails
 * GitLab Flow Branching
   * master
