@@ -20,7 +20,9 @@
   * master
   * feature branches (short-living; 1:1 correspondence to issues)
 * Documentation
-  * In code: every method / every class
+  * In code: 
+     * every method: general purpose, (some details), parameter and their types, return value(s) and their types. Use type annotations
+     * every class
   * In README.md: General project structure; how to install; how to use
   * GitLab Wiki: More technical details; Links to papers, analyses, ...
 * Reproducibility:
