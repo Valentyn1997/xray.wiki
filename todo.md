@@ -1,3 +1,28 @@
+# General
+* 90min meeting every 2 weeks
+* SCRUM
+  * Determine SCRUM master
+  * Do sprint planning (in GitLab)
+* Time Tracking:
+  * Take it serious
+  * Do always connect /estimate to some comment above, where you briefly explain what you did
+  * Keep tasks connected to /estimate as small as possible (and feasible)
+* Testing / Continuous Integration
+  * py.test
+  * unittest
+  * doctest
+  * ...
+  * Setup Code Coverage Badge
+* GitLab Flow Branching
+  * master
+  * feature branches (short-living; 1:1 correspondence to issues)
+* Documentation
+  * In code: every method / every class
+  * In README.md: General project structure; how to install; how to use
+  * GitLab Wiki: More technical details; Links to papers, analyses, ...
+* Reproducibility:
+  * dvc / mlflow
+
 # TODO
 * Get familar with Python (@everyone)
 * Get familar with numpy (@everyone)
