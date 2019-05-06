@@ -47,3 +47,4 @@
 * Preprocessing:
   * Crop to x-ray image medium (by detecting rectangle, cf. https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/ ? )
   * Histogram Equalisation (improves readability for humans, cf. https://en.wikipedia.org/wiki/Histogram_equalization#Full-sized_image)
+  * Some manual preprocessing, to localise and center the hand, cf. https://www.vision.rwth-aachen.de/media/course/WS/2016/computer-vision/cv16-part03-image-processing2.pdf
