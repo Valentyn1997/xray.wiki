@@ -44,3 +44,6 @@
 * Familarise with CNNs (e.g. using http://cs231n.stanford.edu/ )
 * Do some research about convolutional auto-encoders (also denoising, variational)
 * Download dataset from https://syncandshare.lrz.de/dlpw/fiNA6i7eUvFAf9T75uzytEBq/.zip (Password is "bdss2019")
+* Preprocessing:
+  * Crop to x-ray image medium (by detecting rectangle, cf. https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/ ? )
+  * Histogram Equalisation (improves readability for humans, cf. https://en.wikipedia.org/wiki/Histogram_equalization#Full-sized_image)
