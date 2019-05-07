@@ -48,3 +48,9 @@
   * Crop to x-ray image medium (by detecting rectangle, cf. https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/ ? )
   * Histogram Equalisation (improves readability for humans, cf. https://en.wikipedia.org/wiki/Histogram_equalization#Full-sized_image)
   * Some manual preprocessing, to localise and center the hand, cf. https://www.vision.rwth-aachen.de/media/course/WS/2016/computer-vision/cv16-part03-image-processing2.pdf
+  * Do you need to resample? crop? augment? registration? normalise? 
+  * Data preparation to feed into network
+* Think about approach; mock-up implementation 
+  * Use case example: https://doi.org/10.1117/12.2292276 (abstract only) 
+* Think about how to evaluate (i.e. metrics)
+* Train initial baseline model(s)
