@@ -37,7 +37,7 @@ More than 1400 studies are normal. About 500 studies are not normal.
 ![patient00218](uploads/b3aee24edae0bffdadd0938b56449caa/patient00218.png)
 ![patient00218_3](uploads/6f9fc8663aa8814357c9e385fb3a1b0f/patient00218_3.png)
 
-### 2. Not all hand in a picture
+### 2. Not whole hand in a picture
 
 ![patient00457_3](uploads/5486a1e36b37fbcdeb350144cb97e55d/patient00457_3.png)
 
