@@ -1,8 +1,6 @@
 # Articles
 ## Intro
-[Building Autoencoders in Keras](https://blog.keras.io/building-autoencoders-in-keras.html)
-## Variational Autoencoders
-[Variational Autoencoders Explained](http://anotherdatum.com/vae.html)
+[Building Autoencoders in Keras](https://blog.keras.io/building-autoencoders-in-keras.html).
 In this tutorial, we will answer some common questions about autoencoders, and we will cover code examples of the following models:
 
 - a simple autoencoder based on a fully-connected layer
@@ -12,6 +10,9 @@ In this tutorial, we will answer some common questions about autoencoders, and w
 - an image denoising model
 - a sequence-to-sequence autoencoder
 - a variational autoencoder
+
+## Variational Autoencoders
+[Variational Autoencoders Explained](http://anotherdatum.com/vae.html). After reading this post, you'll be equipped with the theoretical understanding of the inner workings of VAE, as well as being able to implement one yourself.
 
 # Literature overview
 ## Unsupervised learning using Convolutional Autoencoders
