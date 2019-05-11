@@ -11,6 +11,8 @@ In this tutorial, we will answer some common questions about autoencoders, and w
 - a sequence-to-sequence autoencoder
 - a variational autoencoder
 
+[08_AE.pdf](uploads/a2e67850026e829f45b12e6e1a838635/08_AE.pdf) Slides to get the basic idea of AE.
+
 ## Variational Autoencoders
 [Variational Autoencoders Explained](http://anotherdatum.com/vae.html). After reading this post, you'll be equipped with the theoretical understanding of the inner workings of VAE, as well as being able to implement one yourself.
 
