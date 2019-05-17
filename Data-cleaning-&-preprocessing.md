@@ -2,15 +2,27 @@ Basic scheme: https://drive.google.com/file/d/1ooGtgptBMmHt6cuFXs1TAkPeOpHFMQOL/
 
 ## Augmentation: artificially increase the train data
 
-### 2 possible approaches:
+### Possible approaches to transform the data
 
-- offline augmentation: Extend the present data set.
-- online augmentation (augmentation on the fly): Extend the data set on each mini-batch.
+The first one is to transform the current images. The second one is to use GANs to produce new images
 
-### Different styles: 
+- **Different styles of transformation:** 
 
 light augmentation: only flipping etc.
-heavier augmentation: see light and heavier augmentation (link)
+heavier augmentation (see [light and heavier augmentation](https://arxiv.org/pdf/1802.07042.pdf))
+
+- **GAN:**
+
+Use GAN to produce new images similar to the current images to feed them in the model.
+
+### 2 possible approaches to use augmentation:
+
+- **offline augmentation**: Extend the present data set. The images will be transformed (for example with numpy) and stored.
+- **online augmentation (augmentation on the fly)**: Extend the data set on each mini-batch. The transformed images won't be stored physically and will be used in a subset in mini-batches. Set seed to make it reproducible.
+
+### Approaches to this project:
+
+1.  Use traditional transformation like flipping. Don't move the images because it can result in missing parts of the hand and lead to a not normal hand.
 
 ### Papers about data augmentation:
 
