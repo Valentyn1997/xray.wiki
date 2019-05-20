@@ -60,3 +60,4 @@
    * https://github.com/aleju/imgaug
    * https://mipt-oulu.github.io/solt/Medical_Data_Augmentation_CXR14.html
 * [ ] Improve baseline architecture
+* [ ] Spatial Transformer: https://arxiv.org/pdf/1506.02025.pdf / https://eccv2018.org/openaccess/content_ECCV_2018/papers/Zhixin_Shu_Deforming_Autoencoders_Unsupervised_ECCV_2018_paper.pdf
