@@ -1,9 +1,20 @@
 # Train/validation/test split
 
 Ideal  train-validation-test split will look like: 
+- each subset has different patients
+- 
 ![image](uploads/59326721b896e64d384fdc1cc6b5557d/image.png)
-1. *Train subset*. 
- - Size: 3855
- - Percentage from original data: 0.695471766191593
- - Percentage of negative samples in subset: 100%. So that we train on normal images.
- - Number of patients in subset: 1381
+
+But if want balanced number of labels in validation-test subset, train will be really small (50% only). Remember the distribution of labels:
+![image](uploads/a437100a4a25c739d08e81e9fa58e9ef/image.png)
+
+1. **Train subset**. 
+   - Size: 3855
+   - Percentage from original data: 0.695471766191593
+   - Percentage of negative samples in subset: 1.00. So that we train on normal images.
+   - Number of patients in subset: 1381
+2. **Validation subset**. 
+   - Size: 859
+   - Percentage from original data: 0.15497023272596067
+   - Percentage of negative samples in subset: 0.11525029103608847
+   - Number of patients in subset: 294
