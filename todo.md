@@ -54,3 +54,9 @@
   * Use case example: https://doi.org/10.1117/12.2292276 (abstract only) 
 * Think about how to evaluate (i.e. metrics)
 * Train initial baseline model(s)
+* [ ] Additional Data Augmentation: e.g. Shearing, Rotation, Brightness Adjustment, Contrast, Smoothing, ...
+   * https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
+   * https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
+   * https://github.com/aleju/imgaug
+   * https://mipt-oulu.github.io/solt/Medical_Data_Augmentation_CXR14.html
+* [ ] Improve baseline architecture
