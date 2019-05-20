@@ -6,7 +6,7 @@ Ideal  train-validation-test split will look like:
 - ideally: the same nuber of positives/negatives in validation/test dataset
 ![image](uploads/59326721b896e64d384fdc1cc6b5557d/image.png)
 
-But if want balanced number of labels in validation-test subset, train will be really small (50% only). Remember the distribution of labels:
+But if we want balanced number of labels in validation-test subset, the train set will be really small (50% only). Remember the distribution of labels:
 ![image](uploads/a437100a4a25c739d08e81e9fa58e9ef/image.png)
 
 1. **Train subset**. 
