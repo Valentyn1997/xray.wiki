@@ -27,7 +27,7 @@ But if we want balanced number of labels in validation-test subset, the train se
 
 ## Evaluation metric
 - In validation/test subset - sort all images by MSE values.
-- Define threshold by ROC analysis
+- Define threshold by ROC analysis, calculate AUC
 - Calculate F1-score:
 
 ```math
