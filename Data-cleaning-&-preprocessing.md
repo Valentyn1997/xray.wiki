@@ -59,3 +59,23 @@ Use GAN to produce new images similar to the current images to feed them in the 
 [Data Augmentation for Computer Vision with PyTorch (Part 1: Image Classification)](https://colab.research.google.com/drive/109vu3F1LTzD1gdVV6cho9fKGx7lzbFll)
 
 [Data Augmentation and Sampling for Pytorch](https://modelzoo.co/model/data-augmentation-and-sampling-for-pytorch)
+
+
+## Cropping 
+
+In order to crop XRAY images, preprocessing is done using the __opencv__ library.
+
+Rectangle shapes are found by using the opencv method __findContours__.
+
+### Properties
+
+- Skewed rectangles are found and accepted by the algorithm as well.
+- In case when a rectangle is skewed or part of the shape is not in the image, the minimal area rectangle is found around the shape to crop.
+
+### Limitations
+
+- When a big part of a rectangle is not in the image frames, there are problems with detecting it.
+
+### References
+[Shape detection tutorial](https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/)  
+[Cropping found shape](https://jdhao.github.io/2019/02/23/crop_rotated_rectangle_opencv/)
