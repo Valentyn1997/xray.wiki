@@ -42,6 +42,10 @@ Use GAN to produce new images similar to the current images to feed them in the 
 
 [Preprocessing x-ray data](http://www.sustech.edu/staff_publications/20150304095209133.pdf)
 
+-[DOPING: Generative Data Augmentation for Unsupervised Anomaly Detection with GAN](https://arxiv.org/pdf/1808.07632.pdf):
+
+   - "Show that our oversampling pipeline is a unified one: it is generally applicable to datasets with different complex data distributions. To the best of our knowledge, our method is the first data augmentation technique focused on improving performance in unsupervised anomaly detection. "
+
 ### Practical implementation:
 
 [Image Augmentation Examples in Python: Medium. Numpy](https://towardsdatascience.com/image-augmentation-examples-in-python-d552c26f2873)
