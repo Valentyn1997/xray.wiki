@@ -7,7 +7,10 @@ Step by Step process for mac:
 5. *cd mlflow/examples/sklearn_elasticnet_wine/*
 6. **python3 train.py &**
 7. **mlflow ui**
+
+
 Do not close this.
+
 
 8. Now open another terminal
 9. locally type this: (change italic stuff with your credits)
