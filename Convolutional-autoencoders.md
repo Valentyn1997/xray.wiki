@@ -26,3 +26,5 @@ https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f
 ## Unsupervised learning using Convolutional Autoencoders
 
 [Pre-Training CNNs Using Convolutional Autoencoders](https://www.ni.tu-berlin.de/fileadmin/fg215/teaching/nnproject/cnn_pre_trainin_paper.pdf)
+
+[Stacked Convolutional Auto-Encoders for Hierarchical Feature Extraction](http://people.idsia.ch/~ciresan/data/icann2011.pdf)
