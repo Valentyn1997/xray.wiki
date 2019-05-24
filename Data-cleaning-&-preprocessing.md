@@ -42,9 +42,13 @@ Use GAN to produce new images similar to the current images to feed them in the 
 
 [Preprocessing x-ray data](http://www.sustech.edu/staff_publications/20150304095209133.pdf)
 
--[DOPING: Generative Data Augmentation for Unsupervised Anomaly Detection with GAN](https://arxiv.org/pdf/1808.07632.pdf):
+- [DOPING: Generative Data Augmentation for Unsupervised Anomaly Detection with GAN](https://arxiv.org/pdf/1808.07632.pdf):
 
    - "Show that our oversampling pipeline is a unified one: it is generally applicable to datasets with different complex data distributions. To the best of our knowledge, our method is the first data augmentation technique focused on improving performance in unsupervised anomaly detection. "
+
+- [Improved X-Ray Bone Segmentation by Normalization and Augmentation Strategies](https://link-springer-com.emedien.ub.uni-muenchen.de/chapter/10.1007/978-3-658-25326-4_24)
+
+   - Show how augmentation can imporve X-Ray bone segmentation
 
 ### Practical implementation:
 
