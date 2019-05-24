@@ -1,7 +1,7 @@
 Step by step process (mac):
 1. Open terminal
 2. Jupyter is already installed both machines? Most probably yes.
-3. Connect to your remote account using local terminal: **ssh hitansh@10.195.1.56 -i ~/.ssh/hitansh**
+3. Connect to your remote account using local terminal: **ssh *hitansh*@10.195.1.56 -i *~/.ssh/hitansh***
 4. After connecting: type this remotely: **jupyter notebook --no-browser --port=8889**
 5. Keep that terminal running.
 6. Open new local terminal.
