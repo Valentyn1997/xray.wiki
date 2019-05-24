@@ -22,9 +22,16 @@ https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f
 ## Variational Autoencoders
 [Variational Autoencoders Explained](http://anotherdatum.com/vae.html). After reading this post, you'll be equipped with the theoretical understanding of the inner workings of VAE, as well as being able to implement one yourself.
 
+
 # Literature overview
 ## Unsupervised learning using Convolutional Autoencoders
 
 [Pre-Training CNNs Using Convolutional Autoencoders](https://www.ni.tu-berlin.de/fileadmin/fg215/teaching/nnproject/cnn_pre_trainin_paper.pdf)
 
 [Stacked Convolutional Auto-Encoders for Hierarchical Feature Extraction](http://people.idsia.ch/~ciresan/data/icann2011.pdf)
+
+## Extension to CAE
+
+[DEEP AUTOENCODING GAUSSIAN MIXTURE MODEL FOR UNSUPERVISED ANOMALY DETECTION](https://openreview.net/pdf?id=BJJLHbb0-)
+
+![DEEP AUTOENCODING GAUSSIAN MIXTURE MODEL](uploads/86da2a2c929872e6ae944046416803ff/Bildschirmfoto_2019-05-24_um_16.37.36.png)
