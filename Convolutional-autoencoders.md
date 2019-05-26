@@ -35,3 +35,6 @@ https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f
 [DEEP AUTOENCODING GAUSSIAN MIXTURE MODEL FOR UNSUPERVISED ANOMALY DETECTION](https://openreview.net/pdf?id=BJJLHbb0-)
 
 ![DEEP AUTOENCODING GAUSSIAN MIXTURE MODEL](uploads/86da2a2c929872e6ae944046416803ff/Bildschirmfoto_2019-05-24_um_16.37.36.png)
+
+
+Edit: This paper has good information about the autoencders: [autoencoder.pdf](uploads/411552a088ab17a9d2aec521239a54d0/autoencoder.pdf)
