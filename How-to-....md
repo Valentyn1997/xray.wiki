@@ -1,7 +1,7 @@
 ## ... detach/attach sessions with tmux 
 Step by step tutorial
 
-1. Connect to remote using local terminal: `ssh *hitansh*@10.195.1.56 -i *~/.ssh/hitansh` 
+1. Connect to remote using local terminal: `ssh *hitansh*@10.195.1.150 -i *~/.ssh/hitansh` 
 2. In remote, create new tmux-session: `tmux new -s <session_name>`
 3. Tmux will create virtual command line, which should look like this:
 ![image](uploads/91ac4a950704a6a30bce07e9d8b5ece8/image.png)
@@ -22,7 +22,7 @@ Step by step process Mac/Windows:
 1. Open terminal
 2. Jupyter is already installed both machines? Most probably yes.
 3. Connect to your remote account using local terminal:  
-`ssh *hitansh*@10.195.1.56 -i *~/.ssh/hitansh`
+`ssh *hitansh*@10.195.1.150 -i *~/.ssh/hitansh`
 4. After connecting: type this remotely:  
 `jupyter notebook --no-browser --port=8889`
 5. Keep that terminal running.
@@ -33,7 +33,7 @@ Step by step process Mac/Windows:
 9. Copy the token
 10. Open another local terminal
 11. Type locally:  
-`ssh -N -f -L localhost:8889:localhost:8889 *hitansh*@10.195.1.56 -i *~/.ssh/hitansh`
+`ssh -N -f -L localhost:8889:localhost:8889 *hitansh*@10.195.1.150 -i *~/.ssh/hitansh`
 12. Visit [localhost:8889](localhost:8889) locally on browser
 13. Paste the token that you copied in step 9
 
@@ -53,7 +53,7 @@ Do not close this.
 
 6. Now open local terminal
 7. locally type this: (change `<username>` stuff with your credits)
-`ssh -N -f -L localhost:8892:localhost:5000 <username>@10.195.1.56 -i *~/.ssh/id_rsa`
+`ssh -N -f -L localhost:8892:localhost:5000 <username>@10.195.1.150 -i *~/.ssh/id_rsa`
 8. Visit [localhost:8892](localhost:8892)
 
 Ref: https://www.mlflow.org/docs/latest/tutorial.html
