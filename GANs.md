@@ -1,2 +1,0 @@
-GANs can solve the problem of a small train set by generating sample images. The following example demonstrates usage of GANs for  medical liver images:
-* [GAN-based Synthetic Medical Image Augmentation for increased CNN Performance in Liver Lesion Classification](https://arxiv.org/pdf/1803.01229.pdf)
