@@ -22,3 +22,6 @@
 
 - [Augmentation: Chest x-ray generation and data augmentation for cardiovascular abnormality classification](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/10574/105741M/Chest-x-ray-generation-and-data-augmentation-for-cardiovascular-abnormality/10.1117/12.2293971.short?SSO=1) 
    - "In this work, we investigate the use of GANs for producing chest X-ray images to augment a dataset. This dataset is then used to train a convolutional neural network to classify images for cardiovascular abnormalities. We compare our augmentation strategy with traditional data augmentation and show higher accuracy for normal vs abnormal classification in chest X-rays."
+
+- GANs can solve the problem of a small train set by generating sample images. The following example demonstrates usage of GANs for  medical liver images:
+* [GAN-based Synthetic Medical Image Augmentation for increased CNN Performance in Liver Lesion Classification](https://arxiv.org/pdf/1803.01229.pdf)
