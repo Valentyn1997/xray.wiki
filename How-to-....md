@@ -1,3 +1,19 @@
+## ... detach/attach sessions with tmux 
+Step by step tutorial
+
+1. Connect to remote using local terminal: `ssh *hitansh*@10.195.1.56 -i *~/.ssh/hitansh` 
+2. In remote, create new tmux-session: `tmux new -s <session_name>`
+3. Tmux will create virtual command line, which should look like this:
+![image](uploads/91ac4a950704a6a30bce07e9d8b5ece8/image.png)
+4. Do your stuff in virtual command line (e.g. start training: `PYTHONPATH=../../ python3 train.py`)
+![image](uploads/9d4bd5328d71556951952f22923a0417/image.png)
+5. Type `Ctrl+B` and then `d` - to detach a session.
+6. Type `tmux ls`, to see all active sessions.
+7. Type `tmux attach-session -t <session_name>`, to attach existing session.
+8. To kill existing session, type in virtual command line: `Ctrl + B` and `x`.
+
+Ref: https://linuxize.com/post/getting-started-with-tmux/.
+
 ## ... work with jupyter remotely
 Step by step process Mac/Windows:
 
