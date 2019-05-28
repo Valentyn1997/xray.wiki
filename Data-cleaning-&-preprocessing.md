@@ -91,3 +91,16 @@ Rectangle shapes are found by using the opencv method __findContours__.
 ### References
 [Shape detection tutorial](https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/)  
 [Cropping found shape](https://jdhao.github.io/2019/02/23/crop_rotated_rectangle_opencv/)
+
+## Data normalisation
+
+Right before feeding image batches are normalized in the following way:
+1. **Histogram equalisation**. After histogram equalisation, the values in image are on scale [0, 255]. With HE, model is observed to train faster.
+2. **Min-max normalisation**. For scaling all values to [0, 1] range.
+```math
+\bar{img} = \frac{img - \min{(img)}}{\max{(img)} - \min{(img)}}.
+```
+Result will look like:
+![image](uploads/849dec0ca84727bf38b0457968cda368/image.png)
+
+References: http://cs231n.github.io/neural-networks-2/#datapre, https://en.wikipedia.org/wiki/Histogram_equalization#Full-sized_image
