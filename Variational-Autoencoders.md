@@ -6,6 +6,9 @@ VAE seems to bring a huge improvement to the usual autoencoders, especially Dise
 
 [Nice Youtube video on VAE](https://www.youtube.com/watch?v=9zKuYvjFFS8)
 
+- [Variational Autoencoder based Anomaly Detection using Reconstruction Probability](http://dm.snu.ac.kr/static/docs/TR/SNUDM-TR-2015-03.pdf)
+  - "We propose an anomaly detection method using the reconstruction probability from the variational autoencoder. The reconstruction probability is a probabilistic measure that takes into account the variability of the distribution of variables. The reconstruction probability has a theoretical background making it a more principled and objective anomaly score than the reconstruction error, which is used by autoencoder and principal components based anomaly detection methods"
+
 ## VAE for medical images
 
 - [Unsupervised pathology detection in medical images using conditional variational autoencoders](https://doi.org/10.1007/s11548-018-1898-0)
