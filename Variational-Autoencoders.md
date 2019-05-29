@@ -5,3 +5,22 @@ VAE seems to bring a huge improvement to the usual autoencoders, especially Dise
 [Disentangled Variational Auto-Encoder for Semi-supervised Learning](https://arxiv.org/pdf/1709.05047.pdf)
 
 [Nice Youtube video on VAE](https://www.youtube.com/watch?v=9zKuYvjFFS8)
+
+## VAE for medical images
+
+- [Unsupervised pathology detection in medical images using conditional variational autoencoders](https://doi.org/10.1007/s11548-018-1898-0)
+  - Pathology detection in medical image data
+  - "Our method is based on learning the entire variability of healthy data and detect pathologies by their differences to the learned norm. For this purpose, we use **conditional variational autoencoders which learn the reconstruction and encoding distribution of healthy images and also have the ability to integrate certain prior knowledge about the data (condition)**."
+  - "different 2D and 3D datasets show that the approach is suitable for the detection of pathologies and deliver reasonable Dice coefficients and AUCs. Also this method can estimate missing correspondences in pathological images and thus can be used as a pre-step to a registration method."
+  - "variational autoencoder (VAE) [5] is a form of autoencoders that assumes a prior distribution of the latent space (typically normal distribution) motivated by the logical distribution of the input data on some particular domain" 
+  - "**VAEs can be conditioned** (CVAE) [18], by adding an extra prior semantic information about the data, e.g., a label. This way the z-space distribution is learned per condition and more control over the learned space and recon- struction of images is possible."
+  - Comparison to "**AnoGAN **is a GAN-based method, also following the idea of learning the representation of healthy images. Similarly to the approach in this work, the authors combine a z-space distance and an image reconstruction dis- tance of the images in test phase, defining an anomaly score to differentiate between pathologies and healthy tissue."
+
+- [Unsupervised Detection of Lesions in Brain MRI using constrained adversarial auto-encoders](https://arxiv.org/pdf/1806.04972.pdf)
+  - "In this work, we approached the challenge of lesion detection in an unsupervised-learning manner by learning prior knowledge from healthy data and detect abnormalities according to the learned healthy data distribution. We investigated the detection performance abnormality based methods, namely VAE and AAE using brain MRI images. We then analyzed the behavior of these models and proposed a latent constraint to ensure latent consistency and enable more accurate detection of abnormal regions. We showed that the abnormal lesions can be detected with the investigated models and the accuracy of detection can be improved with our proposed latent constraint. A natural competitive to the models we presented is the AnoGAN model."
+
+## Constrain
+
+- [Deep Autoencoding Models for Unsupervised Anomaly Segmentation in Brain MR Images](https://arxiv.org/pdf/1804.04488.pdf)
+  - "Previous approaches towards deep unsupervised anomaly detection model patches of normal anatomy with variants of Autoen- coders or GANs, and detect anomalies either as outliers in the learned feature space or from large reconstruction errors. In contrast to these patch-based approaches, we show that deep spatial autoencoding models can be efficiently used to capture normal anatomical variability of entire 2D brain MR images. "
+  - "Our experiments show that AE & VAE models with dense bottlenecks cannot reconstruct anomalies, but at the same time lack the capability to reconstruct important fine details in brain MR images such as brain convolutions."
