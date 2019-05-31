@@ -32,11 +32,11 @@ https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f
 
 ## Extension to CAE
 
-[DEEP AUTOENCODING GAUSSIAN MIXTURE MODEL FOR UNSUPERVISED ANOMALY DETECTION](https://openreview.net/pdf?id=BJJLHbb0-)
+- [DEEP AUTOENCODING GAUSSIAN MIXTURE MODEL FOR UNSUPERVISED ANOMALY DETECTION](https://openreview.net/pdf?id=BJJLHbb0-)
 
 ![DEEP AUTOENCODING GAUSSIAN MIXTURE MODEL](uploads/86da2a2c929872e6ae944046416803ff/Bildschirmfoto_2019-05-24_um_16.37.36.png)
 
-[Robust, Deep and Inductive Anomaly Detection](https://arxiv.org/pdf/1704.06743.pdf) "This paper addresses both issues in a single model, the robust autoencoder. This method learns a nonlinear subspace that captures the majority of data points, while allowing for some data to have arbitrary corruption. The model is simple to train and leverages recent advances in the optimisation of deep neural networks. Experiments on a range of real-world datasets highlight the model’s effectiveness." Might be helpfull for improving CAE
+- [Robust, Deep and Inductive Anomaly Detection](https://arxiv.org/pdf/1704.06743.pdf) "This paper addresses both issues in a single model, the robust autoencoder. This method learns a nonlinear subspace that captures the majority of data points, while allowing for some data to have arbitrary corruption. The model is simple to train and leverages recent advances in the optimisation of deep neural networks. Experiments on a range of real-world datasets highlight the model’s effectiveness." Might be helpfull for improving CAE
 
 
 
