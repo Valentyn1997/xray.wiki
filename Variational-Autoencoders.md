@@ -22,6 +22,11 @@ VAE seems to bring a huge improvement to the usual autoencoders, especially Dise
 - [Unsupervised Detection of Lesions in Brain MRI using constrained adversarial auto-encoders](https://arxiv.org/pdf/1806.04972.pdf)
   - "In this work, we approached the challenge of lesion detection in an unsupervised-learning manner by learning prior knowledge from healthy data and detect abnormalities according to the learned healthy data distribution. We investigated the detection performance abnormality based methods, namely VAE and AAE using brain MRI images. We then analyzed the behavior of these models and proposed a latent constraint to ensure latent consistency and enable more accurate detection of abnormal regions. We showed that the abnormal lesions can be detected with the investigated models and the accuracy of detection can be improved with our proposed latent constraint. A natural competitive to the models we presented is the AnoGAN model."
 
+- Different architectures mostly for brain images
+  - [Unsupervised Lesion Detection in Brain CT using Bayesian Convolutional Autoencoders](https://openreview.net/pdf?id=S1hpzoisz) uses baysian convolutional autoencoder
+  - [Deep Generative Models in the Real-World: An Open Challenge from Medical Imaging](https://arxiv.org/pdf/1806.05452.pdf) " Results indicate that convolutional VAE, Bayesian VAE and AAE have great potential to be further studied and developed to gain higher detection accuracy." for abnormality detection
+  - 
+
 ## Constrain
 
 - [Deep Autoencoding Models for Unsupervised Anomaly Segmentation in Brain MR Images](https://arxiv.org/pdf/1804.04488.pdf)
