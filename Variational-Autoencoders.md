@@ -25,7 +25,6 @@ VAE seems to bring a huge improvement to the usual autoencoders, especially Dise
 - Different architectures mostly for brain images
   - [Unsupervised Lesion Detection in Brain CT using Bayesian Convolutional Autoencoders](https://openreview.net/pdf?id=S1hpzoisz) uses baysian convolutional autoencoder
   - [Deep Generative Models in the Real-World: An Open Challenge from Medical Imaging](https://arxiv.org/pdf/1806.05452.pdf) " Results indicate that convolutional VAE, Bayesian VAE and AAE have great potential to be further studied and developed to gain higher detection accuracy." for abnormality detection
-  - 
 
 ## Constrain
 
