@@ -22,4 +22,7 @@ see [Evaluate usability of GANs, flow based models](https://gitlab.lrz.de/random
 
 see [Evaluate usability of GANs, flow based models](https://gitlab.lrz.de/random_state42/xray/wikis/Evaluate-usability-of-GANs,-flow-based-models)
 
+# Spatial Transformers
 
+Helps model to be spatial invariant.
+See [Spatial transformers](https://gitlab.lrz.de/random_state42/xray/wikis/Spatial-Transformers)
