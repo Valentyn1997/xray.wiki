@@ -61,3 +61,11 @@
    * https://mipt-oulu.github.io/solt/Medical_Data_Augmentation_CXR14.html
 * [ ] Improve baseline architecture
 * [ ] Spatial Transformer: https://arxiv.org/pdf/1506.02025.pdf / https://eccv2018.org/openaccess/content_ECCV_2018/papers/Zhixin_Shu_Deforming_Autoencoders_Unsupervised_ECCV_2018_paper.pdf
+
+## New  
+* [ ] Analyse your baseline model quantitatively, i.e. how does your evaluation measure behave w.r.t. to hyperparameters; output is a document/Wiki page of your findings, including suggestions in which areas to further tune the model, e.g. # of layers, encoding dimensionality, etc.
+* [ ] Analyse effect of data normalisation (cropping hand, removing labels). Does this influence training progress, e.g. models converges faster, with fewer parameters, etc.; does it benefit in your downstream task, i.e. improve the evaluation measure for outlier detection; again, output is a document/Wiki page
+* [ ] analyse effect of data augmentation: similar to point before
+* [ ] repeat the above mentioned qualitatively, i.e. can you see changes in the quality of the reconstruction, on the types of detected outliers, etc
+* [ ] another preprocessing option: try to obtain a rough pixelwise mask of the hand using "classic, hand-designed" image (greyscale/binary) preprocessing, i.e. (dynamic/local/global) thresholding plus morphological operators (opening, closing). Then, train with masked reconstruction error, i.e. evaluate loss only for pixels within the mask.(cf. http://www.vision.rwth-aachen.de/media/course/WS/2016/computer-vision/cv16-part02-image-processing1.pdf )
+* [ ] if you decide on using GANs / generative models -> apply and evaluate them.
