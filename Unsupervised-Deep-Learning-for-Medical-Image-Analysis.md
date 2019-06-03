@@ -5,6 +5,8 @@
 
 # Autoencoder
 
+[Robust Anomaly Detection in Images using Adversarial Autoencoders](https://arxiv.org/pdf/1901.06355.pdf)
+
 ## Convolutional Autoencoder
 
 see [Convolutional autoencoders](https://gitlab.lrz.de/random_state42/xray/wikis/Convolutional-autoencoders)
