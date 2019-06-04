@@ -27,4 +27,7 @@ Link: https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/
 3.1 After labelling images and setting up workspaces, you need to create a label map. You can find this file in dvc: /workspace/trainind_demo/annotations/label_map.pbtxt
 
 3.2 Then you need to create records.
-Py file for this: gitlab: 
+Py file for this: dvc: /scripts/preprocessing
+
+3.3 Pipeline
+Already configured training pipeline is in dvc: /workspace/training_demo
