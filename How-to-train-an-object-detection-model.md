@@ -31,3 +31,11 @@ Py file for this: dvc: /scripts/preprocessing
 
 3.3 Pipeline
 Already configured training pipeline is in dvc: /workspace/training_demo
+
+
+
+4. After model training, you'd want to test your model. You can find object detection jupyter notebook in gitlab's notebook folder.
+
+Reason for above scripts in DVC and not in gitlab: They are supposed to be run in the environment and not independently.
+The whole envt is over 2GB large.
+Putting the files away from required files would lead to unnecessary clutter.
