@@ -12,6 +12,7 @@ VAE seems to bring a huge improvement to the usual autoencoders, especially Dise
 ## VAE for medical images
 
 - [Unsupervised pathology detection in medical images using conditional variational autoencoders](https://doi.org/10.1007/s11548-018-1898-0)
+![image](uploads/5bc715bcaaef50653ac6c7c13a9fceaf/image.png)
   - Pathology detection in medical image data
   - "Our method is based on learning the entire variability of healthy data and detect pathologies by their differences to the learned norm. For this purpose, we use **conditional variational autoencoders which learn the reconstruction and encoding distribution of healthy images and also have the ability to integrate certain prior knowledge about the data (condition)**."
   - "different 2D and 3D datasets show that the approach is suitable for the detection of pathologies and deliver reasonable Dice coefficients and AUCs. Also this method can estimate missing correspondences in pathological images and thus can be used as a pre-step to a registration method."
