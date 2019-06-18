@@ -18,7 +18,7 @@ To detect the anomalies:
 
 ![image](uploads/4e2f35b73834865edaa597fe6947730b/image.png)
 
-This **image above **is reconstructed by using **50 features**. Reducing the features reduces the sensitivity of algorithms.
+This **image above** is reconstructed by using **50 features**. Reducing the features reduces the sensitivity of algorithms.
 
 **10 features** reconstruction:
 
