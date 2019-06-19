@@ -14,7 +14,7 @@ To detect the anomalies:
 
 ![image](uploads/226836b0f2e28d4f1fdf1778ae0903cf/image.png)
 
-2. Then we factorise the image as a **product** of **weight** and **influence**:
+2. Then we factorise the image as a **product** of **weight** and **influence** by using *Non negative matrix factorisation*:
 
 ![image](uploads/4e2f35b73834865edaa597fe6947730b/image.png)
 
@@ -29,6 +29,7 @@ This **image above** is reconstructed by using **50 features**. Reducing the fea
 ![image](uploads/9305954d2bcceac1caba7344d58c2498/image.png)
 
 We can see that there are some **anomalies** at the **bottom**.
+We find these anomalies(or outliers) by using the *DBSCAN* algorithm.
 
 Similarly, we analysed the **influence** matrix.
 
