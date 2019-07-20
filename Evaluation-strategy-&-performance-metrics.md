@@ -10,24 +10,24 @@ But if we want balanced number of labels in validation-test subset, the train se
 ![image](uploads/a437100a4a25c739d08e81e9fa58e9ef/image.png)
 
 1. **Train subset**. 
-   - Size: 3855
-   - Percentage from original data: 0.695471766191593
+   - Size: 3012
+   - Percentage from original data: 0.5145199863341305
    - Percentage of negative samples in subset: 1.00. So that we train on normal images.
-   - Number of patients in subset: 1381
+   - Number of patients in subset: 1017
 2. **Validation subset**. 
-   - Size: 859
-   - Percentage from original data: 0.15497023272596067
-   - Percentage of negative samples in subset: 0.11525029103608847
-   - Number of patients in subset: 294
+   - Size: 1419
+   - Percentage from original data: 0.2423983600956611
+   - Percentage of negative samples in subset: 0.485553206483439
+   - Number of patients in subset: 473
 3. **Test subset**
-   - Size: 829
-   - Percentage from original data: 0.14955800108244632
-   - Percentage of negative samples in subset: 0.12665862484921592
-   - Number of patients in subset: 295
+   - Size: 1423
+   - Percentage from original data: 0.24308165357020842
+   - Percentage of negative samples in subset: 0.4195361911454673
+   - Number of patients in subset: 474
 
 ## Evaluation metric
-- In validation/test subset - sort all images by MSE values.
-- Define threshold by ROC analysis, calculate AUC
+- In validation/test subset - sort all images by outlier score values (different models have outlier scores).
+- Define threshold by ROC analysis, calculate AUC.
 - Calculate F1-score:
 
 ```math
