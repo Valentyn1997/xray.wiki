@@ -8,7 +8,7 @@ The summary of the research about different unsupervised methods to find anomali
 
 ## General
 
-- see [Evaluation strategy and metrics](https://gitlab.lrz.de/random_state42/xray/wikis/Evaluation-strategy-&-metrics)
+- see [Evaluation strategy and performance metrics](https://gitlab.lrz.de/random_state42/xray/wikis/Evaluation-strategy-&-performance-metrics)
 - see [How to ...](https://gitlab.lrz.de/random_state42/xray/wikis/How-to-...)
 
 ## Data Cleaning
