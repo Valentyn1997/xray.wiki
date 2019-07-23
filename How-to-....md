@@ -57,3 +57,26 @@ Do not close this.
 8. Visit [localhost:8892](localhost:8892)
 
 Ref: https://www.mlflow.org/docs/latest/tutorial.html
+
+
+## ... work with dvc
+
+To pull data from dvc remote on openstack:
+
+1. `git pull`
+1. Be sure, that you have private key named id_rsa stored in .ssh/
+1. Install correct dvc: `pip install dvc[ssh]`
+1. Run `dvc remote add -f -d myremote ssh://<username>@10.195.1.150:/home/ubuntu/xray_data/` in project directory.
+1. Run `dvc pull`.
+
+You can run: `dvc remote modify --local myremote keyfile <your ssh key file>` if the private key is not names id_rsa (see: https://dvc.org/doc/commands-reference/remote-modify)
+
+Push:
+
+`dvc status`
+
+`dvc commit`
+
+`dvc push`
+
+Note1: update data.dvc in git as well by using `git commit` Note2: rename config to config.local and empty the contents of config
