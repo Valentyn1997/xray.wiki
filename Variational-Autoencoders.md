@@ -1,4 +1,26 @@
-VAE seems to bring a huge improvement to the usual autoencoders, especially Disentangled version. We should consider using it. 
+## Variational Autoencoder 
+
+Variational Autoencoder (VAE) is a convolutional autoencoder with distributional assumptions on data. Similar to a classic (vanilla) autoencoder, Variational Autoencoder's architecture includes encoder and decoder layers with bottleneck layers between them.
+The difference hides in the mentioned bottleneck layers. When image passes encoder layers, we get mean and variance vectors associated with Gaussian distribution, which as a result form a so-called hidden representation. Then, the sampled output is passed to the decoder network to do the reconstruction job. The figure below demonstrates the described architecture.
+
+[figure here]
+
+#### Loss
+
+The loss function used in Variational Autoencoder is a sum of two components:  binary cross-entropy loss between original and reconstructed images and Kulback-Leiber divergence between the current distribution of the image and Normal distribution.
+
+[loss formula here]
+
+#### Architecture
+
+In order to solve the task different network sizes for VAE were tried out. As a result of experiments, the following network was selected as the most successful one (according to ROC-AUC metric and reconstruction quality):
+
+[network architecture here]
+
+
+### References
+
+Disentangled version, which might bring improvement to vanilla VAE 
 
 [Disentangled Variational Autoencoder](https://towardsdatascience.com/disentanglement-with-variational-autoencoder-a-review-653a891b69bd)
 
