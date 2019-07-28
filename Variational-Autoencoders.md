@@ -11,6 +11,8 @@ The loss function used in Variational Autoencoder is a sum of two components:  b
 
 [loss formula here]
 
+Choice of binary cross-entropy loss was motivated by the similar works in the frame of reconstructing images. However, tried out MSE and L1-loss did not make significant (noticeable) changes in the ROC-AUC score.  
+
 #### Architecture
 
 In order to solve the task different network sizes for VAE were tried out. As a result of experiments, the following network was selected as the most successful one (according to ROC-AUC metric and reconstruction quality):
