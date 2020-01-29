@@ -9,22 +9,17 @@
 
 ## Convolutional Autoencoder
 
-see [Convolutional autoencoders](https://gitlab.lrz.de/random_state42/xray/wikis/Convolutional-autoencoders)
+see [Convolutional autoencoders](https://github.com/Valentyn1997/xray/wiki/Convolutional-autoencoders)
 
 ## Variational Autoencoders
 
-see [variational autoencoders](https://gitlab.lrz.de/random_state42/xray/wikis/Variational-Autoencoders)
+see [Variational autoencoders](https://github.com/Valentyn1997/xray/wiki/Variational-Autoencoders)
 
-# GAN
+## GAN / Flow-based models
 
-see [Evaluate usability of GANs, flow based models](https://gitlab.lrz.de/random_state42/xray/wikis/Evaluate-usability-of-GANs,-flow-based-models)
+see [Evaluate usability of GANs, flow based models](https://github.com/Valentyn1997/xray/wiki/Evaluate-usability-of-GANs,-flow-based-models)
 
-
-# Flow based models
-
-see [Evaluate usability of GANs, flow based models](https://gitlab.lrz.de/random_state42/xray/wikis/Evaluate-usability-of-GANs,-flow-based-models)
-
-# Spatial Transformers
+## Spatial Transformers
 
 Helps model to be spatial invariant.
-See [Spatial transformers](https://gitlab.lrz.de/random_state42/xray/wikis/Spatial-Transformers)
+See [Spatial transformers](https://github.com/Valentyn1997/xray/wiki/Spatial-Transformers)
