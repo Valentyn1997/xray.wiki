@@ -30,6 +30,5 @@ But if we want balanced number of labels in validation-test subset, the train se
 - Define threshold by ROC analysis, calculate AUC.
 - Calculate F1-score:
 
-```math
-{\displaystyle F_{1}=\left({\frac {\mathrm {recall} ^{-1}+\mathrm {precision} ^{-1}}{2}}\right)^{-1}=2\cdot {\frac {\mathrm {precision} \cdot \mathrm {recall} }{\mathrm {precision} +\mathrm {recall} }}}.
-```
+
+![F_{1}=\left({\frac {\mathrm {recall} ^{-1}+\mathrm {precision} ^{-1}}{2}}\right)^{-1}=2\cdot {\frac {\mathrm {precision} \cdot \mathrm {recall} }{\mathrm {precision} +\mathrm {recall} }}](https://render.githubusercontent.com/render/math?math=F_%7B1%7D%3D%5Cleft(%7B%5Cfrac%20%7B%5Cmathrm%20%7Brecall%7D%20%5E%7B-1%7D%2B%5Cmathrm%20%7Bprecision%7D%20%5E%7B-1%7D%7D%7B2%7D%7D%5Cright)%5E%7B-1%7D%3D2%5Ccdot%20%7B%5Cfrac%20%7B%5Cmathrm%20%7Bprecision%7D%20%5Ccdot%20%5Cmathrm%20%7Brecall%7D%20%7D%7B%5Cmathrm%20%7Bprecision%7D%20%2B%5Cmathrm%20%7Brecall%7D%20%7D%7D)
