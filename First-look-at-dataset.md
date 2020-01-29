@@ -1,6 +1,6 @@
 # First look at dataset
 
-[Report of unusual cases - notebook](https://gitlab.lrz.de/random_state42/xray/blob/19-presentation-for-08-05-2019-global-meeting/notebooks/dataset/Dataset%20analysis.ipynb)
+[Report of unusual cases - notebook](https://github.com/Valentyn1997/xray/blob/master/notebooks/dataset/Dataset%20analysis.ipynb)
 
 ## Goal project
 
