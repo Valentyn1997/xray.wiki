@@ -97,9 +97,8 @@ Rectangle shapes are found by using the opencv method __findContours__.
 Right before feeding image batches are normalized in the following way:
 1. **Histogram equalisation**. After histogram equalisation, the values in image are on scale [0, 255]. With HE, model is observed to train faster.
 2. **Min-max normalisation**. For scaling all values to [0, 1] range.
-```math
-\bar{img} = \frac{img - \min{(img)}}{\max{(img)} - \min{(img)}}.
-```
+![\bar{img} = \frac{img - \min{(img)}}{\max{(img)} - \min{(img)}}](https://render.githubusercontent.com/render/math?math=%5Cbar%7Bimg%7D%20%3D%20%5Cfrac%7Bimg%20-%20%5Cmin%7B(img)%7D%7D%7B%5Cmax%7B(img)%7D%20-%20%5Cmin%7B(img)%7D%7D)
+
 Result will look like:
 ![image](uploads/849dec0ca84727bf38b0457968cda368/image.png)
 
